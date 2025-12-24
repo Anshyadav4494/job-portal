@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form - Apply Now</title>
+    <meta name="description"
+        content="Submit your job application with our comprehensive online form. Upload your resume and provide all necessary details.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-wrapper">
+            <div class="form-header">
+                <h1>Job Application Form</h1>
+                <p>Fill out the form below to apply for your dream position</p>
+            </div>
+
+            <form id="jobApplicationForm" enctype="multipart/form-data">
+                <!-- Personal Information Section -->
+                <div class="form-section">
+                    <h2>Personal Information</h2>
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name <span class="required">*</span></label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+91 98765 43210">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" rows="3"
+                            placeholder="Enter your complete address"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="city">City <span class="required">*</span></label>
+                            <input type="text" id="city" name="city" required placeholder="City">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="state">State <span class="required">*</span></label>
+                            <select id="state" name="state" required>
+                                <option value="">Select State</option>
+                                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                                <option value="Arunachal Pradesh">Arunachal Pradesh</option>
+                                <option value="Assam">Assam</option>
+                                <option value="Bihar">Bihar</option>
+                                <option value="Chhattisgarh">Chhattisgarh</option>
+                                <option value="Goa">Goa</option>
+                                <option value="Gujarat">Gujarat</option>
+                                <option value="Haryana">Haryana</option>
+                                <option value="Himachal Pradesh">Himachal Pradesh</option>
+                                <option value="Jharkhand">Jharkhand</option>
+                                <option value="Karnataka">Karnataka</option>
+                                <option value="Kerala">Kerala</option>
+                                <option value="Madhya Pradesh">Madhya Pradesh</option>
+                                <option value="Maharashtra">Maharashtra</option>
+                                <option value="Manipur">Manipur</option>
+                                <option value="Meghalaya">Meghalaya</option>
+                                <option value="Mizoram">Mizoram</option>
+                                <option value="Nagaland">Nagaland</option>
+                                <option value="Odisha">Odisha</option>
+                                <option value="Punjab">Punjab</option>
+                                <option value="Rajasthan">Rajasthan</option>
+                                <option value="Sikkim">Sikkim</option>
+                                <option value="Tamil Nadu">Tamil Nadu</option>
+                                <option value="Telangana">Telangana</option>
+                                <option value="Tripura">Tripura</option>
+                                <option value="Uttar Pradesh">Uttar Pradesh</option>
+                                <option value="Uttarakhand">Uttarakhand</option>
+                                <option value="West Bengal">West Bengal</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="pincode">Pincode <span class="required">*</span></label>
+                            <input type="text" id="pincode" name="pincode" required placeholder="000000" maxlength="6">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Position Details Section -->
+                <div class="form-section">
+                    <h2>Position Details</h2>
+
+                    <div class="form-group">
+                        <label for="position">Position Applied For <span class="required">*</span></label>
+                        <select id="position" name="position" required>
+                            <option value="">Select Position</option>
+                            <option value="Frontend Developer">Frontend Developer</option>
+                            <option value="Backend Developer">Backend Developer</option>
+                            <option value="Full Stack Developer">Full Stack Developer</option>
+                            <option value="UI/UX Designer">UI/UX Designer</option>
+                            <option value="Data Analyst">Data Analyst</option>
+                            <option value="Project Manager">Project Manager</option>
+                            <option value="DevOps Engineer">DevOps Engineer</option>
+                            <option value="Quality Assurance">Quality Assurance</option>
+                            <option value="Business Analyst">Business Analyst</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="department">Department <span class="required">*</span></label>
+                        <select id="department" name="department" required>
+                            <option value="">Select Department</option>
+                            <option value="Engineering">Engineering</option>
+                            <option value="Design">Design</option>
+                            <option value="Marketing">Marketing</option>
+                            <option value="Sales">Sales</option>
+                            <option value="Human Resources">Human Resources</option>
+                            <option value="Finance">Finance</option>
+                            <option value="Operations">Operations</option>
+                            <option value="Customer Support">Customer Support</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Employment Type <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="employmentType" value="Full-time" required>
+                                <span>Full-time</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="employmentType" value="Part-time">
+                                <span>Part-time</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="employmentType" value="Contract">
+                                <span>Contract</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="employmentType" value="Internship">
+                                <span>Internship</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="expectedSalary">Expected Salary (Annual in ₹)</label>
+                        <input type="number" id="expectedSalary" name="expectedSalary" placeholder="e.g., 600000"
+                            min="0">
+                    </div>
+                </div>
+
+                <!-- Qualifications Section -->
+                <div class="form-section">
+                    <h2>Qualifications & Experience</h2>
+
+                    <div class="form-group">
+                        <label for="education">Highest Education <span class="required">*</span></label>
+                        <select id="education" name="education" required>
+                            <option value="">Select Education Level</option>
+                            <option value="High School">High School</option>
+                            <option value="Diploma">Diploma</option>
+                            <option value="Bachelor's Degree">Bachelor's Degree</option>
+                            <option value="Master's Degree">Master's Degree</option>
+                            <option value="PhD">PhD</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="experience">Years of Experience <span class="required">*</span></label>
+                        <select id="experience" name="experience" required>
+                            <option value="">Select Experience</option>
+                            <option value="Fresher">Fresher (0 years)</option>
+                            <option value="1-2 years">1-2 years</option>
+                            <option value="3-5 years">3-5 years</option>
+                            <option value="6-10 years">6-10 years</option>
+                            <option value="10+ years">10+ years</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Skills <span class="required">*</span></label>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="HTML/CSS">
+                                <span>HTML/CSS</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="JavaScript">
+                                <span>JavaScript</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="React">
+                                <span>React</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="Node.js">
+                                <span>Node.js</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="Python">
+                                <span>Python</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="Java">
+                                <span>Java</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="SQL">
+                                <span>SQL</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="MongoDB">
+                                <span>MongoDB</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="Git">
+                                <span>Git</span>
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="skills" value="AWS">
+                                <span>AWS</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="additionalSkills">Additional Skills</label>
+                        <textarea id="additionalSkills" name="additionalSkills" rows="3"
+                            placeholder="List any other relevant skills"></textarea>
+                    </div>
+                </div>
+
+                <!-- Documents Upload Section -->
+                <div class="form-section">
+                    <h2>Documents Upload</h2>
+
+                    <div class="form-group">
+                        <label for="resume">Resume/CV <span class="required">*</span></label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                            <label for="resume" class="file-upload-label">
+                                <span class="file-upload-icon">📄</span>
+                                <span class="file-upload-text">Click to upload or drag and drop</span>
+                                <span class="file-upload-hint">PDF, DOC, DOCX (Max 5MB)</span>
+                            </label>
+                            <div class="file-upload-preview" id="resumePreview"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="coverLetter">Cover Letter</label>
+                        <div class="file-upload-wrapper">
+                            <input type="file" id="coverLetter" name="coverLetter" accept=".pdf,.doc,.docx">
+                            <label for="coverLetter" class="file-upload-label">
+                                <span class="file-upload-icon">📝</span>
+                                <span class="file-upload-text">Click to upload or drag and drop</span>
+                                <span class="file-upload-hint">PDF, DOC, DOCX (Max 5MB)</span>
+                            </label>
+                            <div class="file-upload-preview" id="coverLetterPreview"></div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="portfolio">Portfolio/Website Link</label>
+                        <input type="url" id="portfolio" name="portfolio"
+                            placeholder="https://yourportfolio.com or https://github.com/yourusername">
+                    </div>
+                </div>
+
+                <!-- Additional Information Section -->
+                <div class="form-section">
+                    <h2>Additional Information</h2>
+
+                    <div class="form-group">
+                        <label>When can you start? <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="availability" value="Immediately" required>
+                                <span>Immediately</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="availability" value="Within 2 weeks">
+                                <span>Within 2 weeks</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="availability" value="Within 1 month">
+                                <span>Within 1 month</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="availability" value="More than 1 month">
+                                <span>More than 1 month</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Willing to relocate? <span class="required">*</span></label>
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="relocate" value="Yes" required>
+                                <span>Yes</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="relocate" value="No">
+                                <span>No</span>
+                            </label>
+                            <label class="radio-label">
+                                <input type="radio" name="relocate" value="Maybe">
+                                <span>Maybe</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="referral">How did you hear about us?</label>
+                        <select id="referral" name="referral">
+                            <option value="">Select Source</option>
+                            <option value="Job Portal">Job Portal</option>
+                            <option value="Company Website">Company Website</option>
+                            <option value="LinkedIn">LinkedIn</option>
+                            <option value="Employee Referral">Employee Referral</option>
+                            <option value="Social Media">Social Media</option>
+                            <option value="Recruitment Agency">Recruitment Agency</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="coverMessage">Why do you want to work with us?</label>
+                        <textarea id="coverMessage" name="coverMessage" rows="5"
+                            placeholder="Tell us why you're interested in this position and what makes you a great fit..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label terms-checkbox">
+                            <input type="checkbox" name="terms" id="terms" required>
+                            <span>I agree to the <a href="#" class="link">Terms and Conditions</a> and <a href="#"
+                                    class="link">Privacy Policy</a> <span class="required">*</span></span>
+                        </label>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="newsletter" id="newsletter">
+                            <span>Subscribe to our newsletter for job updates</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="form-actions">
+                    <button type="submit" class="btn-submit" id="submitBtn">
+                        <span class="btn-text">Submit Application</span>
+                        <span class="btn-icon">→</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-icon">✓</div>
+            <h2>Application Submitted Successfully!</h2>
+            <p>Thank you for applying. We'll review your application and get back to you soon.</p>
+            <button class="btn-modal" onclick="closeModal()">Close</button>
+        </div>
+    </div>
+
+    <!-- Admin Panel -->
+    <div class="admin-panel">
+        <button class="admin-toggle" onclick="toggleAdminPanel()">
+            <span>📊</span> Admin Panel
+        </button>
+        <div class="admin-content" id="adminContent">
+            <h2>Submitted Applications</h2>
+            <div id="applicationsList"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
